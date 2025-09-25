@@ -1,0 +1,23 @@
+.navbar{
+    height: 150px;
+    width: 100%;
+
+}
+
+.navbar:first-child div{
+    max-height: 100dvh;
+    grid-template-rows: auto 1fr auto;
+}
+
+nav div img{
+    max-height: 8.5em;
+}
+
+footer{
+    background-color: green;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}

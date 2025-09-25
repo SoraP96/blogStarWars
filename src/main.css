@@ -1,0 +1,86 @@
+:root{
+  --bg: #0f1115;
+  --panel: #171a21;
+  --panel-2: #1e232d;
+  --border: #2a2f3a;
+  --text: #e6e8ee;
+  --muted: #a7adba;
+  --accent: #e85d75; /* detalle rosado */
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.navbar.bg-dark {
+  background: var(--panel) !important;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-title {
+  font-weight: 800;
+  letter-spacing: .02em;
+  border-left: 3px solid var(--accent);
+  padding-left: .6rem;
+  margin: 2rem 0 1rem;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.35);
+}
+.card .card-body {
+  color: var(--text);
+}
+.card .card-footer {
+  background: var(--panel-2);
+  border-top: 1px solid var(--border);
+}
+
+.badge, .btn {
+  border-radius: 10px;
+}
+
+/* Contenedores de "No Image" */
+.no-image {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted);
+}
+
+/* Scroll horizontal en las filas */
+.row-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+.row-scroll::-webkit-scrollbar { height: 10px; }
+.row-scroll::-webkit-scrollbar-track { background: transparent; }
+.row-scroll::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+}
+
+/* Grid de propiedades en Details */
+.prop-label {
+  color: var(--muted);
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.prop-value {
+  font-weight: 600;
+}
+
+/* Separadores verticales suaves en los bloques*/
+.v-divider {
+  border-left: 1px solid var(--border);
+}
